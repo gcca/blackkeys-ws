@@ -19,7 +19,7 @@ from blackkeys.backends.broker import (
     ParseBrokerNodes,
 )
 from blackkeys.backends.stores.cache import UserAuthKey
-from blackkeys.schema.UserSignup import (
+from blackkeys.schemas.UserSignup import (
     UserSignup,
     UserSignupAddPassword,
     UserSignupAddUsername,

@@ -1,4 +1,4 @@
-namespace blackkeys.schema;
+namespace blackkeys.schemas;
 
 table HydrationMessage {
   name:string (required);

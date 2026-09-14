@@ -18,7 +18,7 @@ from blackkeys.backends.broker import (
     BrokerNode,
     ParseBrokerNodes,
 )
-from blackkeys.schema.HydrationMessage import (
+from blackkeys.schemas.HydrationMessage import (
     HydrationMessage,
     HydrationMessageAddName,
     HydrationMessageEnd,
